@@ -1,5 +1,0 @@
-pytesseract
-Pillow
-python-docx
-PyMuPDF
-tk
