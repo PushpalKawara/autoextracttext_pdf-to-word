@@ -43,7 +43,7 @@ This inspired me to share a public showcase of the project — without exposing 
 ## 🔹 Freelance Use Case
 This project shows how **automation with Python** can save time and create real value:  
 
-✅ **Task:** Convert a 57-page scanned book PDF to Word  
+✅ **Task:** Convert a 128-page scanned book PDF to Word  
 ✅ **Time Taken:** 20 minutes  
 ✅ **Earnings:** $32  
 ✅ **Impact:** Hours of manual effort saved  
