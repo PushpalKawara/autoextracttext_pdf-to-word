@@ -1,6 +1,6 @@
 # OCR-PDF2Word
 
-I recently completed a **freelance project** where the client wanted their **scanned book (57 pages)** to be converted into an **editable Word file**.  
+I recently completed a **freelance project** where the client wanted their **scanned book (128 pages)** to be converted into an **editable Word file**.  
 Doing this manually could have taken **hours or even days**, but I automated the entire task using **Python + OCR (Tesseract)**.  
 
 💡 Result: I delivered the project in just **20 minutes** and earned **$32** 🚀  
