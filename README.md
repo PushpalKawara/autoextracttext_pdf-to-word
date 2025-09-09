@@ -59,11 +59,4 @@ This project shows how **automation with Python** can save time and create real 
 - Using it for your own projects  
 
 📩 Please **contact me** and request access.  
-
----
-
-## 🔹 Next Steps
-1. Visit the repo:  
-   ```bash
-   git clone https://github.com/yourusername/OCR-PDF2Word.git
-   cd OCR-PDF2Word
+pushpalkawara21@gmmail.com
